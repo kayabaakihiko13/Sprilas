@@ -1,0 +1,33 @@
+# Ignore virtual environment
+.venv/
+venv/
+ENV/
+
+# Ignore environment configuration files
+.env
+.env.local
+env.local
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore CSV and Excel output files
+*.csv
+*.xlsx
+
+# Ignore Jupyter Notebook checkpoints (jika pakai notebook)
+.ipynb_checkpoints/
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.swp
